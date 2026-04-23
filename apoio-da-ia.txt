@@ -1,0 +1,16 @@
+Registro de trechos com apoio da IA
+
+1. Estrutura visual da página
+A IA ajudou a sugerir a divisão da interface em duas áreas principais: formulário de cadastro e painel de listagem com resumo de tarefas. A decisão de manter essa organização foi minha porque ela deixa o sistema mais fácil de entender e de apresentar.
+
+2. Estilização com CSS
+A IA apoiou na criação de um estilo visual mais organizado, com cores, espaçamentos, cartões e estados visuais para tarefas pendentes e concluídas. Eu mantive apenas as partes que consegui compreender e que combinavam com a proposta simples da atividade.
+
+3. Lógica em JavaScript
+A IA ajudou a estruturar a lógica de adicionar tarefas, renderizar a lista e alternar o status de cada item. A decisão de usar um array de objetos com descrição, prioridade e status foi validada por mim por ser uma solução direta e fácil de explicar.
+
+4. Persistência local
+A IA sugeriu usar localStorage para manter as tarefas salvas no navegador. Eu aceitei essa melhoria porque ela não complica o sistema e mostra um cuidado extra com a experiência do usuário.
+
+5. Revisão final
+A IA foi usada como apoio para revisar organização, clareza do código e coerência entre os requisitos do enunciado e a implementação final.

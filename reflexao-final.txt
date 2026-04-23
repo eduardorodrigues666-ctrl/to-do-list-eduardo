@@ -1,0 +1,9 @@
+Resposta reflexiva - Como a IA ajudou e quais decisões foram minhas
+
+A Inteligência Artificial me ajudou principalmente como ferramenta de apoio durante a organização da atividade. Com a ajuda dela, consegui revisar os requisitos do trabalho, pensar na estrutura da interface e receber sugestões para deixar o código mais claro e funcional. A IA também foi útil para sugerir melhorias visuais e para revisar a lógica usada na lista de tarefas.
+
+Mesmo com esse apoio, as decisões principais do trabalho foram minhas. Eu defini que o sistema teria um campo para descrição, uma seleção de prioridade e uma listagem com status visual. Também escolhi manter a solução simples, direta e coerente com o que foi pedido no enunciado. Além disso, procurei entender cada parte do código antes de considerar a implementação final pronta.
+
+Outra decisão minha foi aceitar apenas sugestões que eu conseguia compreender e explicar. Em vez de usar a IA como autora do trabalho, eu a utilizei como uma espécie de orientadora técnica, principalmente para revisar e melhorar o que estava sendo construído.
+
+Por isso, considero que a IA participou como apoio no processo, mas a responsabilidade pelas escolhas, pela organização do projeto e pela explicação do funcionamento do sistema continua sendo minha.

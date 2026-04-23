@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List | Atividade de IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-card">
+      <p class="eyebrow">Atividade prática</p>
+      <h1>Lista de tarefas com prioridades e acompanhamento visual.</h1>
+      <p class="hero-copy">
+        Organize suas tarefas, acompanhe o que ainda está pendente e marque o que já foi concluído.
+      </p>
+
+      <form class="task-form" id="task-form">
+        <div class="field-group">
+          <label for="task-input">Descrição da tarefa</label>
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            maxlength="80"
+            placeholder="Ex.: estudar HTML e revisar a atividade"
+            required
+          >
+        </div>
+
+        <div class="field-group">
+          <label for="priority-select">Prioridade</label>
+          <select id="priority-select" name="priority">
+            <option value="Alta">Alta</option>
+            <option value="Média" selected>Média</option>
+            <option value="Baixa">Baixa</option>
+          </select>
+        </div>
+
+        <button type="submit" class="primary-button">Adicionar tarefa</button>
+      </form>
+    </section>
+
+    <section class="panel-card">
+      <div class="panel-header">
+        <div>
+          <p class="panel-label">Resumo</p>
+          <h2>Suas tarefas</h2>
+        </div>
+        <div class="status-badges">
+          <span class="badge" id="pending-count">0 pendentes</span>
+          <span class="badge badge-completed" id="completed-count">0 concluídas</span>
+        </div>
+      </div>
+
+      <ul class="task-list" id="task-list" aria-live="polite"></ul>
+
+      <p class="empty-state" id="empty-state">
+        Nenhuma tarefa cadastrada ainda. Adicione a primeira para começar.
+      </p>
+    </section>
+  </main>
+
+  <template id="task-template">
+    <li class="task-item">
+      <div class="task-main">
+        <button class="toggle-button" type="button" aria-label="Marcar tarefa como concluída"></button>
+        <div>
+          <p class="task-title"></p>
+          <div class="task-meta">
+            <span class="priority-pill"></span>
+            <span class="task-status"></span>
+          </div>
+        </div>
+      </div>
+    </li>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

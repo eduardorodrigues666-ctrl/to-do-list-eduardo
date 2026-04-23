@@ -1,0 +1,37 @@
+Planejamento da solução - To-Do List
+
+Objetivo:
+Desenvolver uma aplicação web simples para controlar tarefas, permitindo cadastrar novas atividades, visualizar a lista completa e marcar tarefas como concluídas.
+
+Estrutura pensada:
+1. Criar um arquivo principal index.html com duas áreas visuais:
+- uma seção de entrada de dados com campo de texto, seletor de prioridade e botão;
+- uma seção de listagem com resumo das tarefas e cards para cada item cadastrado.
+
+2. Usar style.css para organizar o layout, definir cores, tipografia, estados visuais e responsividade.
+
+3. Usar script.js para cuidar da lógica do sistema:
+- capturar o envio do formulário;
+- salvar cada tarefa em uma lista;
+- mostrar todas as tarefas na tela;
+- alterar o status de uma tarefa para concluída ou pendente;
+- atualizar automaticamente a contagem de tarefas pendentes e concluídas.
+
+Fluxo do programa:
+1. O usuário digita a descrição da tarefa.
+2. O usuário escolhe a prioridade.
+3. Ao clicar em "Adicionar tarefa", a tarefa é inserida na lista.
+4. A lista é redesenhada na tela com descrição, prioridade e status.
+5. Ao clicar no botão circular de uma tarefa, seu status muda para concluída ou volta para pendente.
+6. O resumo superior é atualizado conforme a quantidade de tarefas.
+
+Lógica de negócio:
+- Toda tarefa precisa ter uma descrição válida.
+- Cada tarefa possui prioridade: Alta, Média ou Baixa.
+- Cada tarefa possui status: Pendente ou Concluída.
+- O sistema mantém as tarefas no navegador com localStorage para que a lista não seja perdida ao recarregar a página.
+
+Decisões de implementação:
+- A interface será simples, clara e responsiva para funcionar em computador e celular.
+- A listagem terá feedback visual para facilitar a identificação das tarefas concluídas.
+- O arquivo principal ficará na raiz com o nome index.html para facilitar o deploy na Vercel.
